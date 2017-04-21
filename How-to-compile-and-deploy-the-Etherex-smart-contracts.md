@@ -1,0 +1,1 @@
+Etherex requires to know the address of the deployed Etherex smart contracts, this is set inn EtherEx.yaml
